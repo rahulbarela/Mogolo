@@ -1,0 +1,18 @@
+﻿Full processing in this video
+https://youtu.be/Vw0Mi83b4pI?si=kIoPm7TgKTq80vAI
+
+﻿
+apt update -y 
+
+apt upgrade -y 
+
+pkg update -y 
+
+pkg upgrade -y 
+
+pkg install ffmpeg
+
+ termux-setup-storage
+
+cd /sdcard/Mobile-Serial-Codding-File/
+

@@ -1,0 +1,6 @@
+{
+  "name": "SafeCut Studio",
+  "description": "Video processing and creator remix studio with framed templates, custom text bands, built-in CTA blockers, background music mixing, shorts cropping, movie clip cutting, and FFmpeg script export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
